@@ -12,14 +12,24 @@
     <circle cx="308" cy="348" r="34"/>
     <circle cx="256" cy="392" r="16"/>
   </g>
-  <g transform="translate(256,145)" fill="#0b0b0b">
-    <ellipse cx="-24" cy="-44" rx="12" ry="18" transform="rotate(18 -24 -44)"/>
-    <path d="M-19 -45 L19 -45 L26 0 L-26 0 Z"/>
-    <ellipse cx="0" cy="-54" rx="18" ry="20"/>
-    <circle cx="0" cy="-70" r="12"/>
-    <path d="M-14 -77 Q0 -116 14 -77 Q0 -68 -14 -77 Z"/>
-    <path d="M31 -66 L31 -124" stroke="#0b0b0b" stroke-width="8" stroke-linecap="round" fill="none"/>
-    <circle cx="31" cy="-131" r="9" fill="none" stroke="#0b0b0b" stroke-width="8"/>
+  <g transform="translate(256,145)">
+    <ellipse cx="-26" cy="-42" rx="12" ry="18" transform="rotate(18 -26 -42)" fill="#8b5a2b"/>
+    <path d="M-19 -45 L19 -45 L26 0 L-26 0 Z" fill="#b3122e"/>
+    <path d="M-25 -6 L25 -6 L26 0 L-26 0 Z" fill="#f5eeda"/>
+    <path d="M-21 -26 L21 -26 L22 -18 L-22 -18 Z" fill="#0b0b0b"/>
+    <rect x="-4" y="-25" width="8" height="8" fill="#ffd200"/>
+    <rect x="-24" y="-5" width="14" height="5" rx="2" fill="#0b0b0b"/>
+    <rect x="10" y="-5" width="14" height="5" rx="2" fill="#0b0b0b"/>
+    <path d="M12 -38 L31 -69" stroke="#b3122e" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <circle cx="31" cy="-69" r="4.3" fill="#e8b98a"/>
+    <path d="M32 -67 L32 -122" stroke="#ffd200" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <circle cx="32" cy="-128" r="8" fill="none" stroke="#ffd200" stroke-width="7"/>
+    <circle cx="0" cy="-69" r="12" fill="#e8b98a"/>
+    <ellipse cx="0" cy="-52" rx="18" ry="18" fill="#f5eeda"/>
+    <circle cx="-4.2" cy="-73" r="1.7" fill="#0b0b0b"/>
+    <circle cx="4.2" cy="-73" r="1.7" fill="#0b0b0b"/>
+    <path d="M-14 -77 Q0 -114 14 -77 Q0 -68 -14 -77 Z" fill="#b3122e"/>
+    <ellipse cx="0" cy="-75" rx="13.8" ry="4.2" fill="#f5eeda"/>
+    <path d="M0 -109 L0 -93 M-6 -101 L6 -101" stroke="#ffd200" stroke-width="4" stroke-linecap="round" fill="none"/>
   </g>
-  <path d="M256 40 L256 68 M242 54 L270 54" stroke="#ffd200" stroke-width="6" stroke-linecap="round"/>
 </svg>

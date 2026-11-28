@@ -11,13 +11,23 @@
     <circle cx="950" cy="420" r="44"/>
     <circle cx="870" cy="480" r="20"/>
   </g>
-  <g transform="translate(880,130)" fill="#0b0b0b">
-    <path d="M-34 -78 L34 -78 L44 0 L-44 0 Z"/>
-    <ellipse cx="0" cy="-92" rx="30" ry="34"/>
-    <circle cx="0" cy="-120" r="20"/>
-    <path d="M-24 -130 Q0 -196 24 -130 Q0 -116 -24 -130 Z"/>
-    <path d="M52 -112 L52 -210" stroke="#0b0b0b" stroke-width="12" stroke-linecap="round" fill="none"/>
-    <circle cx="52" cy="-220" r="14" fill="none" stroke="#0b0b0b" stroke-width="12"/>
+  <g transform="translate(880,130)">
+    <ellipse cx="-42" cy="-70" rx="20" ry="30" transform="rotate(18 -42 -70)" fill="#8b5a2b"/>
+    <path d="M-34 -78 L34 -78 L44 0 L-44 0 Z" fill="#b3122e"/>
+    <path d="M-42 -10 L42 -10 L44 0 L-44 0 Z" fill="#f5eeda"/>
+    <path d="M-37 -44 L37 -44 L39 -30 L-39 -30 Z" fill="#0b0b0b"/>
+    <rect x="-6" y="-42" width="12" height="14" fill="#ffd200"/>
+    <path d="M20 -64 L52 -116" stroke="#b3122e" stroke-width="14" stroke-linecap="round" fill="none"/>
+    <circle cx="52" cy="-116" r="7" fill="#e8b98a"/>
+    <path d="M54 -112 L54 -204" stroke="#ffd200" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <circle cx="54" cy="-214" r="14" fill="none" stroke="#ffd200" stroke-width="12"/>
+    <circle cx="0" cy="-116" r="20" fill="#e8b98a"/>
+    <ellipse cx="0" cy="-88" rx="30" ry="30" fill="#f5eeda"/>
+    <circle cx="-7" cy="-122" r="2.8" fill="#0b0b0b"/>
+    <circle cx="7" cy="-122" r="2.8" fill="#0b0b0b"/>
+    <path d="M-24 -128 Q0 -192 24 -128 Q0 -114 -24 -128 Z" fill="#b3122e"/>
+    <ellipse cx="0" cy="-126" rx="23" ry="7" fill="#f5eeda"/>
+    <path d="M0 -184 L0 -156 M-10 -170 L10 -170" stroke="#ffd200" stroke-width="7" stroke-linecap="round" fill="none"/>
   </g>
   <text x="70" y="240" font-family="Arial Black, Arial, sans-serif" font-size="92" font-weight="900" fill="#ffd200" stroke="#000" stroke-width="6" paint-order="stroke">ONCE UPON</text>
   <text x="70" y="340" font-family="Arial Black, Arial, sans-serif" font-size="92" font-weight="900" fill="#ffd200" stroke="#000" stroke-width="6" paint-order="stroke">A TIME IN</text>
