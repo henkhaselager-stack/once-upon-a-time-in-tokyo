@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0b0b0b"/>
+  <g fill="#ffd200" opacity=".12">
+    <circle cx="60" cy="60" r="4"/><circle cx="120" cy="60" r="4"/><circle cx="180" cy="60" r="4"/>
+    <circle cx="60" cy="120" r="4"/><circle cx="120" cy="120" r="4"/><circle cx="180" cy="120" r="4"/>
+    <circle cx="60" cy="180" r="4"/><circle cx="120" cy="180" r="4"/><circle cx="180" cy="180" r="4"/>
+  </g>
+  <circle cx="880" cy="360" r="230" fill="#efe6cf"/>
+  <g fill="#ddd2b8">
+    <circle cx="790" cy="380" r="30"/>
+    <circle cx="950" cy="420" r="44"/>
+    <circle cx="870" cy="480" r="20"/>
+  </g>
+  <g transform="translate(880,130)" fill="#0b0b0b">
+    <path d="M-34 -78 L34 -78 L44 0 L-44 0 Z"/>
+    <ellipse cx="0" cy="-92" rx="30" ry="34"/>
+    <circle cx="0" cy="-120" r="20"/>
+    <path d="M-24 -130 Q0 -196 24 -130 Q0 -116 -24 -130 Z"/>
+    <path d="M52 -112 L52 -210" stroke="#0b0b0b" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <circle cx="52" cy="-220" r="14" fill="none" stroke="#0b0b0b" stroke-width="12"/>
+  </g>
+  <text x="70" y="240" font-family="Arial Black, Arial, sans-serif" font-size="92" font-weight="900" fill="#ffd200" stroke="#000" stroke-width="6" paint-order="stroke">ONCE UPON</text>
+  <text x="70" y="340" font-family="Arial Black, Arial, sans-serif" font-size="92" font-weight="900" fill="#ffd200" stroke="#000" stroke-width="6" paint-order="stroke">A TIME IN</text>
+  <text x="70" y="440" font-family="Arial Black, Arial, sans-serif" font-size="92" font-weight="900" fill="#f5eeda" stroke="#000" stroke-width="6" paint-order="stroke">TOKIO</text>
+  <rect x="70" y="490" width="640" height="80" fill="#ffd200" stroke="#000" stroke-width="6"/>
+  <text x="90" y="542" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#000">Een Sinterklaasgedicht in 6 panelen — swipe en lees mee</text>
+</svg>

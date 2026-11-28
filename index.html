@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Once Upon A Time in Tokio — een Sinterklaasgedicht</title>
+<meta name="description" content="Een Sinterklaasgedicht in comic-stijl. Swipe paneel voor paneel door “Once Upon A Time in Tokio”.">
+<meta property="og:title" content="Once Upon A Time in Tokio">
+<meta property="og:description" content="Sinterklaas op de maan. Een gedicht in 6 panelen — swipe en lees mee.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b0b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="assets/moon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="halftone" aria-hidden="true"></div>
+
+<section id="splash" class="screen active">
+  <div class="smiley" aria-hidden="true">
+    <svg viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="20" fill="#ffd200" stroke="#000" stroke-width="3"/>
+      <circle cx="17" cy="19" r="2.6" fill="#000"/>
+      <circle cx="31" cy="19" r="2.6" fill="#000"/>
+      <path d="M13 28 q11 10 22 0" stroke="#000" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M30 27 l7 11" stroke="#c1121f" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <p class="kicker">★ SINTERKLAAS SPECIAL ★</p>
+
+  <div class="scene">
+    <svg viewBox="0 0 400 320" role="img" aria-label="Sinterklaas staat op de maan">
+      <g fill="#ffd200">
+        <path d="M48 36 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3 z"/>
+        <path d="M340 60 l2.5 7 7 2.5 -7 2.5 -2.5 7 -2.5 -7 -7 -2.5 7 -2.5 z"/>
+        <path d="M70 130 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2 z"/>
+        <path d="M352 150 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2 z"/>
+      </g>
+      <g fill="#f5eeda" opacity=".8">
+        <circle cx="110" cy="50" r="2.4"/>
+        <circle cx="290" cy="30" r="2"/>
+        <circle cx="30" cy="200" r="2.2"/>
+        <circle cx="372" cy="220" r="2.4"/>
+        <circle cx="180" cy="26" r="2"/>
+      </g>
+      <circle cx="200" cy="235" r="135" fill="#efe6cf" stroke="#0b0b0b" stroke-width="7"/>
+      <g fill="#ddd2b8">
+        <circle cx="148" cy="252" r="18"/>
+        <circle cx="248" cy="278" r="26"/>
+        <circle cx="205" cy="305" r="12"/>
+        <circle cx="268" cy="232" r="10"/>
+        <circle cx="160" cy="300" r="9"/>
+      </g>
+      <ellipse cx="200" cy="103" rx="34" ry="6" fill="rgba(0,0,0,.18)"/>
+      <g transform="translate(200,100)" style="filter: drop-shadow(0 0 9px rgba(255,210,0,.5))">
+        <g fill="#0b0b0b">
+          <ellipse cx="-21" cy="-38" rx="10" ry="15" transform="rotate(18 -21 -38)"/>
+          <path d="M-16 -38 L16 -38 L22 0 L-22 0 Z"/>
+          <ellipse cx="0" cy="-46" rx="15" ry="17"/>
+          <circle cx="0" cy="-60" r="10"/>
+          <path d="M-12 -66 Q0 -98 12 -66 Q0 -58 -12 -66 Z"/>
+        </g>
+        <path d="M10 -32 L26 -58" stroke="#0b0b0b" stroke-width="7" stroke-linecap="round" fill="none"/>
+        <path d="M27 -56 L27 -102" stroke="#0b0b0b" stroke-width="6" stroke-linecap="round" fill="none"/>
+        <circle cx="27" cy="-107" r="7" fill="none" stroke="#0b0b0b" stroke-width="6"/>
+        <path d="M0 -92 L0 -76 M-6 -84 L6 -84" stroke="#ffd200" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+      </g>
+    </svg>
+  </div>
+
+  <h1 class="title">ONCE UPON<br>A TIME IN <span class="tokio">TOKIO</span></h1>
+
+  <div class="caption-bar">
+    <p>5 december, 23:47 uur. Ergens boven Tokio staat een heilige man op de maan. Er was eens… een gedicht in 6 panelen. Swipe naar rechts om te beginnen.</p>
+    <button id="startBtn" class="btn">▶ BEGIN HET GEDICHT</button>
+  </div>
+</section>
+
+<section id="reader" class="screen">
+  <div class="reader-top">
+    <div class="mini-title">ONCE UPON A TIME IN TOKIO</div>
+  </div>
+  <div id="track" class="track"></div>
+  <div class="reader-bottom">
+    <button id="prevBtn" class="arrow" aria-label="Vorig paneel">‹</button>
+    <div id="dots" class="dots"></div>
+    <button id="nextBtn" class="arrow" aria-label="Volgend paneel">›</button>
+  </div>
+</section>
+
+<button id="musicBtn" class="music-btn" aria-label="Muziek aan of uit">🔇</button>
+<div id="toast" class="toast" role="status"></div>
+<audio id="music" src="music.mp3" loop preload="auto"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
