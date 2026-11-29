@@ -51,6 +51,16 @@ def draw_sint(d, cx, base_y, s):
     d.line([X(-5), Y(-85), X(5), Y(-85)], fill=YELLOW, width=max(2, int(3.5 * s)))
 
 
+MOON_IMG = os.path.join(ASSETS, "moon.png")
+
+
+def paste_moon(d_img, cx, cy, r):
+    moon = Image.open(MOON_IMG).convert("RGB").resize((r * 2, r * 2), Image.LANCZOS)
+    mask = Image.new("L", (r * 2, r * 2), 0)
+    ImageDraw.Draw(mask).ellipse([2, 2, r * 2 - 2, r * 2 - 2], fill=255)
+    d_img.paste(moon, (int(cx - r), int(cy - r)), mask)
+
+
 def make_og():
     W, H = 1200, 630
     img = Image.new("RGB", (W, H), INK)
@@ -58,10 +68,7 @@ def make_og():
     for gx in range(0, W, 40):
         for gy in range(0, H, 40):
             d.ellipse([gx - 2, gy - 2, gx + 2, gy + 2], fill=(40, 36, 8))
-    d.ellipse([880 - 230, 360 - 230, 880 + 230, 360 + 230], fill=MOON)
-    d.ellipse([790 - 30, 380 - 30, 790 + 30, 380 + 30], fill=CRATER)
-    d.ellipse([950 - 44, 420 - 44, 950 + 44, 420 + 44], fill=CRATER)
-    d.ellipse([870 - 20, 480 - 20, 870 + 20, 480 + 20], fill=CRATER)
+    paste_moon(img, 880, 360, 230)
     draw_sint(d, 880, 130, 1.0)
     f1 = ImageFont.truetype(BOLD, 96)
     f2 = ImageFont.truetype(REG, 32)
@@ -78,12 +85,10 @@ def make_og():
 def make_icon(size):
     img = Image.new("RGB", (size, size), INK)
     d = ImageDraw.Draw(img)
-    r = size // 5.3
+    r = int(size // 5.3)
     d.rounded_rectangle([0, 0, size - 1, size - 1], radius=int(size * .19), fill=INK)
     cx, cy = size // 2, int(size * .605)
-    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=MOON)
-    d.ellipse([cx - r // 3, cy - r // 10, cx + r // 10, cy + r // 5], fill=CRATER)
-    d.ellipse([cx - r // 2 + r // 4, cy + r // 4, cx + r // 8 + r // 4, cy + r // 2], fill=CRATER)
+    paste_moon(img, cx, cy, r)
     draw_sint(d, cx, cy - r, size / 512)
     out = os.path.join(ASSETS, f"icon-{size}.png")
     img.save(out, "PNG")

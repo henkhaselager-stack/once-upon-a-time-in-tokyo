@@ -55,14 +55,11 @@
         <circle cx="372" cy="220" r="2.4"/>
         <circle cx="180" cy="26" r="2"/>
       </g>
-      <circle cx="200" cy="235" r="135" fill="#efe6cf" stroke="#0b0b0b" stroke-width="7"/>
-      <g fill="#ddd2b8">
-        <circle cx="148" cy="252" r="18"/>
-        <circle cx="248" cy="278" r="26"/>
-        <circle cx="205" cy="305" r="12"/>
-        <circle cx="268" cy="232" r="10"/>
-        <circle cx="160" cy="300" r="9"/>
-      </g>
+      <defs>
+        <clipPath id="moonClip"><circle cx="200" cy="235" r="132"/></clipPath>
+      </defs>
+      <image href="assets/moon.png" x="68" y="103" width="264" height="264" preserveAspectRatio="xMidYMid slice" clip-path="url(#moonClip)"/>
+      <circle cx="200" cy="235" r="135" fill="none" stroke="#0b0b0b" stroke-width="7"/>
       <ellipse cx="200" cy="103" rx="34" ry="6" fill="rgba(0,0,0,.18)"/>
       <g transform="translate(200,100)" style="filter: drop-shadow(0 0 9px rgba(255,210,0,.45))">
         <ellipse cx="-22" cy="-36" rx="10" ry="15" transform="rotate(18 -22 -36)" fill="#8b5a2b"/>
