@@ -44,12 +44,48 @@ const POEM = [
     "Maar wie nooit even stilstaat,",
     "ziet het moois niet meer."
   ],
-  ...CITIES.slice(5).map(city => [
-    `In ${city.name} …`,
-    "(regel 2 — jouw gedicht)",
-    "(regel 3 — jouw gedicht)",
-    "(regel 4 — jouw gedicht)"
-  ])
+  [
+    "Geen moment rust.",
+    "Dat is de tol van de roem.",
+    "Altijd willen presteren",
+    "Je hebt geen lol van je poen."
+  ],
+  [
+    "Terwijl het er allemaal is",
+    "Het hing al in het zicht.",
+    "Je hoeft niet alles zelf te maken,",
+    "dat is waar ik nu over dicht."
+  ],
+  [
+    "Sint zegt: kijk eens om je heen.",
+    "Feel The Force van dit moment",
+    "precies op deze plek.",
+    "Is alle energie al present"
+  ],
+  [
+    "Kun je in het moment leven?",
+    "Kun je hier even stilstaan?",
+    "Kun je even goed kijken,",
+    "En neem je dit van mij aan?"
+  ],
+  [
+    "Keep It Simple Stupid",
+    "Kus en geniet van klein",
+    "Al het moois zit van binnen",
+    "Dat houdt het echt fijn"
+  ],
+  [
+    "Dus mijn cadeau dit jaar:",
+    "een meditatief event.",
+    "Gedachten even helemaal los.",
+    "Helemaal Zen, in het moment"
+  ],
+  [
+    "Hier word je één",
+    "met het mooiste maakproces:",
+    "je eigen herinneringen.",
+    "je eigen plek, no more mess"
+  ]
 ];
 
 const splash = document.getElementById('splash');
