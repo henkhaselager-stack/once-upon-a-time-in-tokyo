@@ -13,12 +13,44 @@ const CITIES = [
   { name: "Osaka", flag: "🇯🇵", bg: "assets/cities/osaka.svg" }
 ];
 
-const POEM = CITIES.map(city => [
-  `In ${city.name} …`,
-  "(regel 2 — jouw gedicht)",
-  "(regel 3 — jouw gedicht)",
-  "(regel 4 — jouw gedicht)"
-]);
+const POEM = [
+  [
+    "Once upon a time...",
+    "bij het allereerste shot,",
+    "besloot jij als regisseur:",
+    "ik kies mijn eigen lot."
+  ],
+  [
+    "Bigger than life.",
+    "Schrijf ik mijn eigen verhaal,",
+    "van begin tot eind.",
+    "Op het ritme dat ik bepaal."
+  ],
+  [
+    "Let the world be MY stage",
+    "Elke stad een decor.",
+    "Ik wil alles intens beleven",
+    "Altijd dromen van more"
+  ],
+  [
+    "Zijn hele wereld:",
+    "met eigen handen gebouwd.",
+    "9 jaar door beulen,",
+    "Dit is nu vertrouwd"
+  ],
+  [
+    "Altijd aan het grinden,",
+    "altijd in de weer.",
+    "Maar wie nooit even stilstaat,",
+    "ziet het moois niet meer."
+  ],
+  ...CITIES.slice(5).map(city => [
+    `In ${city.name} …`,
+    "(regel 2 — jouw gedicht)",
+    "(regel 3 — jouw gedicht)",
+    "(regel 4 — jouw gedicht)"
+  ])
+];
 
 const splash = document.getElementById('splash');
 const reader = document.getElementById('reader');

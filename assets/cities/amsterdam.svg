@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
 <defs>
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1024"/><stop offset=".7" stop-color="#16233f"/><stop offset="1" stop-color="#1f3050"/></linearGradient>
 <linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a141f"/><stop offset="1" stop-color="#04080e"/></linearGradient>
@@ -32,4 +32,4 @@
 <g stroke="#ffd9a0" stroke-width="3" fill="none" opacity=".85"><path d="M0 560 Q400 520 800 560"/></g>
 <g fill="#ffca5e"><circle cx="120" cy="552" r="7"/><circle cx="260" cy="542" r="7"/><circle cx="400" cy="538" r="7"/><circle cx="540" cy="542" r="7"/><circle cx="680" cy="552" r="7"/></g>
 <g filter="url(#gl)" opacity=".6" fill="#ffca5e"><circle cx="120" cy="552" r="7"/><circle cx="260" cy="542" r="7"/><circle cx="400" cy="538" r="7"/><circle cx="540" cy="542" r="7"/><circle cx="680" cy="552" r="7"/></g>
-</svg>
+<g transform="translate(426,350) rotate(0)" opacity="0.85"><image href="../logo-neon-gold.png" x="-29" y="0" width="58" height="46" filter="url(#gl)" opacity=".55"/><image href="../logo-neon-gold.png" x="-29" y="0" width="58" height="46"/></g><g transform="translate(426,350) rotate(0)" opacity="0.85"><image href="../logo-neon-gold.png" xlink:href="../logo-neon-gold.png" x="-29" y="0" width="58" height="46" filter="url(#gl)" opacity=".55"/><image href="../logo-neon-gold.png" xlink:href="../logo-neon-gold.png" x="-29" y="0" width="58" height="46"/></g></svg>
