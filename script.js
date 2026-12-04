@@ -10,7 +10,8 @@ const CITIES = [
   { name: "Berlijn", flag: "🇩🇪", bg: "assets/cities/berlin.svg" },
   { name: "Lissabon", flag: "🇵🇹", bg: "assets/cities/lisbon.svg" },
   { name: "Los Angeles", flag: "🇺🇸", bg: "assets/cities/losangeles.svg" },
-  { name: "Osaka", flag: "🇯🇵", bg: "assets/cities/osaka.svg" }
+  { name: "Osaka", flag: "🇯🇵", bg: "assets/cities/osaka.svg" },
+  { name: "Zeewolde", flag: "🇳🇱", bg: "assets/cities/zeewolde.svg" }
 ];
 
 const POEM = [
@@ -85,6 +86,9 @@ const POEM = [
     "met het mooiste maakproces:",
     "je eigen herinneringen.",
     "je eigen plek, no more mess"
+  ],
+  [
+    "Pak het maar uit."
   ]
 ];
 
@@ -94,7 +98,7 @@ const track = document.getElementById('track');
 const dotsBox = document.getElementById('dots');
 const prevBtn = document.getElementById('prevBtn');
 const nextBtn = document.getElementById('nextBtn');
-const startBtn = document.getElementById('startBtn');
+const homeBtn = document.getElementById('homeBtn');
 const musicBtn = document.getElementById('musicBtn');
 const music = document.getElementById('music');
 const toast = document.getElementById('toast');
@@ -127,38 +131,6 @@ POEM.forEach((lines, i) => {
   panel.appendChild(num);
   panel.appendChild(cityTitle);
   panel.appendChild(linesBox);
-
-  if (i === total - 1) {
-    const actions = document.createElement('div');
-    actions.className = 'panel-actions';
-    const waText = encodeURIComponent(
-      `🕯️ Once Upon A Time in Tokio — een Sinterklaasgedicht rond de wereld in 12 panelen. Lees het hier: ${location.href}`
-    );
-    const wa = document.createElement('a');
-    wa.className = 'share-btn';
-    wa.href = `https://wa.me/?text=${waText}`;
-    wa.target = '_blank';
-    wa.rel = 'noopener';
-    wa.textContent = '📲 DEEL VIA WHATSAPP';
-    const copy = document.createElement('button');
-    copy.className = 'share-btn';
-    copy.id = 'copyBtn';
-    copy.type = 'button';
-    copy.textContent = '🔗 KOPIEER LINK';
-    actions.appendChild(wa);
-    actions.appendChild(copy);
-    const qrBox = document.createElement('div');
-    qrBox.className = 'qr-box';
-    const qrImg = document.createElement('img');
-    qrImg.src = 'assets/qr-code.png';
-    qrImg.alt = 'QR-code naar het gedicht';
-    const qrLabel = document.createElement('span');
-    qrLabel.textContent = 'scan voor het gedicht';
-    qrBox.appendChild(qrImg);
-    qrBox.appendChild(qrLabel);
-    actions.appendChild(qrBox);
-    panel.appendChild(actions);
-  }
 
   page.appendChild(panel);
   track.appendChild(page);
@@ -207,15 +179,21 @@ function start() {
   splash.classList.remove('active');
   reader.classList.add('active');
   goTo(index);
-  music.play().catch(() => {});
+  music.play().catch(() => setMusicIcon());
 }
 
-startBtn.addEventListener('click', start);
+splash.addEventListener('click', start);
+homeBtn.addEventListener('click', () => {
+  reader.classList.remove('active');
+  splash.classList.add('active');
+  history.replaceState(null, '', location.pathname + location.search);
+  music.pause();
+});
 prevBtn.addEventListener('click', () => goTo(index - 1));
 nextBtn.addEventListener('click', () => goTo(index + 1));
 
 musicBtn.addEventListener('click', () => {
-  if (music.paused) music.play().catch(() => showToast('Plaats je Suno-track als music.mp3 naast index.html'));
+  if (music.paused) music.play().catch(() => { setMusicIcon(); showToast('Plaats je Suno-track als music.mp3 naast index.html'); });
   else music.pause();
 });
 music.addEventListener('play', setMusicIcon);
@@ -286,7 +264,7 @@ if (deep !== null) {
   goTo(deep - 1);
 }
 
-music.play().catch(() => {});
-const tryPlay = () => music.play().catch(() => {});
+music.play().catch(() => setMusicIcon());
+const tryPlay = () => music.play().catch(() => setMusicIcon());
 document.addEventListener('pointerdown', tryPlay, { once: true });
 document.addEventListener('touchstart', tryPlay, { once: true });
