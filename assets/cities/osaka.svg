@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0518"/><stop offset=".65" stop-color="#1c0b3a"/><stop offset="1" stop-color="#33145a"/></linearGradient>
+<linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c0a14"/><stop offset="1" stop-color="#000"/></linearGradient>
+<filter id="gl" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="800" height="1000" fill="url(#sky)"/>
+<g fill="#fff" opacity=".8"><circle cx="80" cy="70" r="1.6"/><circle cx="230" cy="140" r="1.2"/><circle cx="590" cy="80" r="1.6"/><circle cx="730" cy="190" r="1.2"/><circle cx="440" cy="50" r="1.4"/></g>
+<g fill="#0d0716">
+<rect x="0" y="420" width="110" height="380"/><rect x="120" y="380" width="130" height="420"/><rect x="560" y="400" width="120" height="400"/><rect x="690" y="440" width="110" height="360"/>
+<rect x="260" y="460" width="290" height="340"/>
+</g>
+<g filter="url(#gl)" opacity=".95">
+<rect x="135" y="400" width="100" height="70" rx="8" fill="#ff2d78"/>
+<rect x="275" y="480" width="120" height="90" rx="8" fill="#22e0ff"/>
+<rect x="410" y="480" width="120" height="90" rx="8" fill="#ffb02e"/>
+<rect x="575" y="420" width="90" height="70" rx="8" fill="#7C4DFF"/>
+<rect x="140" y="510" width="90" height="50" rx="8" fill="#ff5e3a"/>
+<rect x="285" y="600" width="110" height="60" rx="8" fill="#ff2d78"/>
+<rect x="420" y="600" width="100" height="60" rx="8" fill="#4fc3f7"/>
+</g>
+<g fill="#fff" opacity=".9">
+<rect x="150" y="415" width="70" height="8" rx="4"/><rect x="150" y="432" width="50" height="8" rx="4"/><rect x="150" y="449" width="64" height="8" rx="4"/>
+<rect x="292" y="498" width="86" height="9" rx="4"/><rect x="292" y="516" width="60" height="9" rx="4"/><rect x="292" y="534" width="76" height="9" rx="4"/><rect x="292" y="552" width="52" height="9" rx="4"/>
+<rect x="436" y="498" width="80" height="9" rx="4"/><rect x="436" y="516" width="56" height="9" rx="4"/><rect x="436" y="534" width="70" height="9" rx="4"/>
+<rect x="590" y="435" width="60" height="8" rx="4"/><rect x="590" y="452" width="44" height="8" rx="4"/>
+<rect x="155" y="522" width="60" height="8" rx="4"/><rect x="155" y="540" width="44" height="8" rx="4"/>
+<rect x="302" y="615" width="80" height="9" rx="4"/><rect x="302" y="633" width="56" height="9" rx="4"/>
+<rect x="436" y="615" width="72" height="9" rx="4"/><rect x="436" y="633" width="50" height="9" rx="4"/>
+</g>
+<g>
+<ellipse cx="400" cy="720" rx="70" ry="40" fill="#ff3d2e"/>
+<ellipse cx="400" cy="720" rx="70" ry="40" fill="#ff3d2e" filter="url(#gl)" opacity=".8"/>
+<circle cx="372" cy="706" r="9" fill="#fff"/><circle cx="428" cy="706" r="9" fill="#fff"/>
+<circle cx="372" cy="706" r="4" fill="#0d0716"/><circle cx="428" cy="706" r="4" fill="#0d0716"/>
+<g stroke="#ff3d2e" stroke-width="10" stroke-linecap="round" fill="none">
+<path d="M335 720 L300 700 M335 735 L298 742 M465 720 L500 700 M465 735 L502 742 M360 685 L345 655 M440 685 L455 655"/>
+</g>
+<g fill="#ff3d2e"><circle cx="345" cy="655" r="7"/><circle cx="455" cy="655" r="7"/></g>
+</g>
+<g stroke="#ffd9a0" stroke-width="3" fill="none" opacity=".9"><path d="M0 780 Q400 740 800 780"/></g>
+<g fill="#ff5e3a"><ellipse cx="140" cy="772" rx="10" ry="13"/><ellipse cx="260" cy="764" rx="10" ry="13"/><ellipse cx="400" cy="760" rx="10" ry="13"/><ellipse cx="540" cy="764" rx="10" ry="13"/><ellipse cx="660" cy="772" rx="10" ry="13"/></g>
+<g filter="url(#gl)" opacity=".5" fill="#ff5e3a"><ellipse cx="140" cy="772" rx="10" ry="13"/><ellipse cx="260" cy="764" rx="10" ry="13"/><ellipse cx="400" cy="760" rx="10" ry="13"/><ellipse cx="540" cy="764" rx="10" ry="13"/><ellipse cx="660" cy="772" rx="10" ry="13"/></g>
+<rect y="800" width="800" height="200" fill="url(#st)"/>
+<g opacity=".28" filter="url(#gl)">
+<rect x="135" y="800" width="100" height="120" fill="#ff2d78"/><rect x="275" y="800" width="120" height="140" fill="#22e0ff"/><rect x="410" y="800" width="120" height="140" fill="#ffb02e"/><rect x="575" y="800" width="90" height="110" fill="#7C4DFF"/>
+<ellipse cx="400" cy="840" rx="60" ry="24" fill="#ff3d2e"/>
+</g>
+<g stroke="#232033" stroke-width="4"><line x1="0" y1="870" x2="800" y2="870"/><line x1="0" y1="940" x2="800" y2="940"/></g>
+</svg>

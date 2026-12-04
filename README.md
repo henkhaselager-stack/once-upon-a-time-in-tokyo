@@ -16,14 +16,14 @@ Ga naar `http://localhost:8000`.
 
 ## Hoe het werkt
 
-- **Splash screen**: Sinterklaas op de maan (Watcher/Watchmen-stijl) met een gele tekstbalk onderin. Tik op **BEGIN** of swipe naar rechts.
-- **Lezer**: 6 panelen, elk met 4 rijmende zinnen. Swipe (touch/muis), pijltjestoetsen, de pijlen onderin of de stippen.
+- **Splash screen**: Sinterklaas (in het rood) op de 3D-maan (Watcher/Watchmen-stijl) met een gele tekstbalk onderin. Tik op **BEGIN** of swipe naar rechts.
+- **Lezer**: 12 panelen — één per stad (Tokio → Amsterdam → Accra → Parijs → Dubai → Londen → Milaan → Barcelona → Berlijn → Lissabon → Los Angeles → Osaka). Elke pagina heeft een eigen neon nacht-achtergrond (`assets/cities/*.svg`), een stadstitel "ONCE UPON A TIME IN …" en 4 regels tekst. Swipe (touch/muis), pijltjestoetsen, pijlen, stippen. Deep-link: `…/#5` opent direct paneel 5.
 - **Muziek**: zet je Suno-track neer als `music.mp3` in deze map. De muziek start automatisch bij de eerste tik (autoplay-regels) en kan met de ronde knop rechtsboven aan/uit.
 - **Delen**: op het laatste paneel zit een knop **DEEL VIA WHATSAPP** (wa.me) en **KOPIEER LINK**.
 
 ## Het gedicht aanpassen
 
-Bewerk de regels in `script.js`, bovenaan in het `POEM`-array: 6 arrays van elk 4 zinnen.
+Bewerk de regels in `script.js`: het `POEM`-array wordt automatisch gevuld met 12 stanza's (één per stad in `CITIES`) van elk 4 regels — vervang de placeholders `(regel 2 — jouw gedicht)` etc. door je eigen tekst. Pas evt. de stadsnamen/vlaggen aan in `CITIES`.
 
 ## Afbeeldingen
 
@@ -42,11 +42,12 @@ Zet in de repo-instellingen bij Pages de HTTPS-link in je WhatsApp-bericht, dan 
 ## Bestanden
 
 ```
-index.html      splash + lezer
-style.css       comic-styling (halftone, gele panelen, Bangers/Comic Neue)
-script.js       gedicht (POEM) + swipe-logica + muziek + delen
-manifest.json   PWA manifest
-music.mp3       ← jouw Suno-track hier neerzetten
-assets/         iconen + og-image
-tools/          generator voor previewafbeeldingen
+index.html          splash + lezer
+style.css           comic-styling (halftone, gele panelen, Bangers/Comic Neue)
+script.js           steden (CITIES) + gedicht (POEM) + swipe-logica + muziek + delen
+manifest.json       PWA manifest
+music.mp3           ← jouw Suno-track hier neerzetten
+assets/             iconen + og-image + moon.png (3D maan)
+assets/cities/      12 neon nacht-achtergronden (één per stad, SVG)
+tools/              generator voor previewafbeeldingen
 ```

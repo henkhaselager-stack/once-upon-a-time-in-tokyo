@@ -1,41 +1,24 @@
-const POEM = [
-  [
-    "Er was eens een heilige man,",
-    "die met zijn paard door de wolken kan.",
-    "Naar de maan, hoog in het zwart,",
-    "daar landde hij met pak en met hart."
-  ],
-  [
-    "Op de maan staat geen schoorsteen,",
-    "dus ging de Sint op pad, alleen.",
-    "Hij strooide pepernoten in het zand,",
-    "met een grote zak in zijn rechterhand."
-  ],
-  [
-    "De maan keek toe, zo koud en zo stil,",
-    "toen klonk er een belletje, fijn en schril.",
-    "„Pakjesavond!“ riep een stem uit de nacht,",
-    "voor alle kinderen — ook die hier wacht."
-  ],
-  [
-    "In Tokio brandde een lampje nog,",
-    "bij een kindje dat stil in zijn bedje lag.",
-    "Geen schoorsteen daar, maar wel een raam:",
-    "dus de Sint vloog erheen — wat een naam!"
-  ],
-  [
-    "Hij gleed door het raam, zacht als de wind,",
-    "en legde een pakje op het kussen, bemind.",
-    "Een trein, een pop, een pak stroopwafel zoet —",
-    "alles lag klaar, precies zoals het moet."
-  ],
-  [
-    "Dus kijk vannacht eens naar de maan,",
-    "daar staat een Sint met zijn mijter aan.",
-    "Hij groet Tokio vanop zijn plek:",
-    "slaap lekker, lief kind — tot het volgende pak!"
-  ]
+const CITIES = [
+  { name: "Tokio", flag: "🇯🇵", bg: "assets/cities/tokyo.svg" },
+  { name: "Amsterdam", flag: "🇳🇱", bg: "assets/cities/amsterdam.svg" },
+  { name: "Accra", flag: "🇬🇭", bg: "assets/cities/accra.svg" },
+  { name: "Parijs", flag: "🇫🇷", bg: "assets/cities/paris.svg" },
+  { name: "Dubai", flag: "🇦🇪", bg: "assets/cities/dubai.svg" },
+  { name: "Londen", flag: "🇬🇧", bg: "assets/cities/london.svg" },
+  { name: "Milaan", flag: "🇮🇹", bg: "assets/cities/milan.svg" },
+  { name: "Barcelona", flag: "🇪🇸", bg: "assets/cities/barcelona.svg" },
+  { name: "Berlijn", flag: "🇩🇪", bg: "assets/cities/berlin.svg" },
+  { name: "Lissabon", flag: "🇵🇹", bg: "assets/cities/lisbon.svg" },
+  { name: "Los Angeles", flag: "🇺🇸", bg: "assets/cities/losangeles.svg" },
+  { name: "Osaka", flag: "🇯🇵", bg: "assets/cities/osaka.svg" }
 ];
+
+const POEM = CITIES.map(city => [
+  `In ${city.name} …`,
+  "(regel 2 — jouw gedicht)",
+  "(regel 3 — jouw gedicht)",
+  "(regel 4 — jouw gedicht)"
+]);
 
 const splash = document.getElementById('splash');
 const reader = document.getElementById('reader');
@@ -47,19 +30,25 @@ const startBtn = document.getElementById('startBtn');
 const musicBtn = document.getElementById('musicBtn');
 const music = document.getElementById('music');
 const toast = document.getElementById('toast');
+const miniTitle = document.getElementById('miniTitle');
 
 let index = 0;
 const total = POEM.length;
 
 POEM.forEach((lines, i) => {
+  const city = CITIES[i];
   const page = document.createElement('div');
   page.className = 'page';
+  page.style.backgroundImage = `url('${city.bg}')`;
 
   const panel = document.createElement('div');
   panel.className = 'panel';
   const num = document.createElement('div');
   num.className = 'pagenum';
-  num.textContent = `PANEEL ${i + 1} / ${total}`;
+  num.textContent = `PANEEL ${i + 1} / ${total} · ${city.name.toUpperCase()} ${city.flag}`;
+  const cityTitle = document.createElement('div');
+  cityTitle.className = 'city-title';
+  cityTitle.textContent = `ONCE UPON A TIME IN ${city.name.toUpperCase()}`;
   const linesBox = document.createElement('div');
   linesBox.className = 'lines';
   lines.forEach(line => {
@@ -68,13 +57,14 @@ POEM.forEach((lines, i) => {
     linesBox.appendChild(p);
   });
   panel.appendChild(num);
+  panel.appendChild(cityTitle);
   panel.appendChild(linesBox);
 
   if (i === total - 1) {
     const actions = document.createElement('div');
     actions.className = 'panel-actions';
     const waText = encodeURIComponent(
-      `🕯️ Once Upon A Time in Tokio — een Sinterklaasgedicht in 6 panelen. Lees het hier: ${location.href}`
+      `🕯️ Once Upon A Time in Tokio — een Sinterklaasgedicht rond de wereld in 12 panelen. Lees het hier: ${location.href}`
     );
     const wa = document.createElement('a');
     wa.className = 'share-btn';
@@ -98,7 +88,7 @@ POEM.forEach((lines, i) => {
   const dot = document.createElement('button');
   dot.className = 'dot';
   dot.type = 'button';
-  dot.setAttribute('aria-label', `Ga naar paneel ${i + 1}`);
+  dot.setAttribute('aria-label', `Ga naar ${city.name}`);
   dot.addEventListener('click', () => goTo(i));
   dotsBox.appendChild(dot);
 });
@@ -109,6 +99,7 @@ function goTo(i) {
   if (!splash.classList.contains('active')) {
     history.replaceState(null, '', '#' + (index + 1));
   }
+  if (miniTitle) miniTitle.textContent = `ONCE UPON A TIME IN ${CITIES[index].name.toUpperCase()}`;
   Array.from(track.children).forEach((page, j) => {
     page.classList.remove('active');
     if (j === index) {
@@ -137,7 +128,7 @@ function setMusicIcon() {
 function start() {
   splash.classList.remove('active');
   reader.classList.add('active');
-  goTo(0);
+  goTo(index);
   music.play().catch(() => {});
 }
 
