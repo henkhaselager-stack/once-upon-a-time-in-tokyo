@@ -106,6 +106,9 @@ POEM.forEach((lines, i) => {
 function goTo(i) {
   index = Math.max(0, Math.min(total - 1, i));
   track.style.transform = `translateX(-${index * 100}%)`;
+  if (!splash.classList.contains('active')) {
+    history.replaceState(null, '', '#' + (index + 1));
+  }
   Array.from(track.children).forEach((page, j) => {
     page.classList.remove('active');
     if (j === index) {
@@ -197,4 +200,19 @@ document.addEventListener('touchend', e => {
 document.addEventListener('mousedown', e => swipeStart(e.clientX, e.clientY));
 document.addEventListener('mouseup', e => swipeEnd(e.clientX, e.clientY));
 
+function hashPanel() {
+  const m = location.hash.match(/^#(\d+)$/);
+  return m ? Math.max(1, Math.min(total, parseInt(m[1], 10))) : null;
+}
+
+window.addEventListener('hashchange', () => {
+  const n = hashPanel();
+  if (n !== null && !splash.classList.contains('active')) goTo(n - 1);
+});
+
 goTo(0);
+const deep = hashPanel();
+if (deep !== null) {
+  start();
+  goTo(deep - 1);
+}
