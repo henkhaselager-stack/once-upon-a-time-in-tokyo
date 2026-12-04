@@ -147,6 +147,16 @@ POEM.forEach((lines, i) => {
     copy.textContent = '🔗 KOPIEER LINK';
     actions.appendChild(wa);
     actions.appendChild(copy);
+    const qrBox = document.createElement('div');
+    qrBox.className = 'qr-box';
+    const qrImg = document.createElement('img');
+    qrImg.src = 'assets/qr-code.png';
+    qrImg.alt = 'QR-code naar het gedicht';
+    const qrLabel = document.createElement('span');
+    qrLabel.textContent = 'scan voor het gedicht';
+    qrBox.appendChild(qrImg);
+    qrBox.appendChild(qrLabel);
+    actions.appendChild(qrBox);
     panel.appendChild(actions);
   }
 
@@ -275,3 +285,8 @@ if (deep !== null) {
   start();
   goTo(deep - 1);
 }
+
+music.play().catch(() => {});
+const tryPlay = () => music.play().catch(() => {});
+document.addEventListener('pointerdown', tryPlay, { once: true });
+document.addEventListener('touchstart', tryPlay, { once: true });

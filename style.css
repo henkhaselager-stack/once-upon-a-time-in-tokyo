@@ -41,6 +41,26 @@ body {
   justify-content: center;
   text-align: center;
   padding: 20px;
+  background: #05050a url('assets/cities/tokyo.svg') center / cover no-repeat;
+}
+#splash::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,.15) 45%, rgba(0,0,0,.7) 100%);
+}
+#splash > * { position: relative; z-index: 1; }
+
+.subtitle {
+  font-weight: 700;
+  font-size: clamp(1rem, 4vw, 1.35rem);
+  color: var(--paper);
+  background: rgba(0,0,0,.55);
+  display: inline-block;
+  padding: 4px 16px;
+  margin: -6px 0 18px;
+  border: 2px solid var(--yellow);
+  text-shadow: 2px 2px 0 #000;
 }
 
 .kicker {
@@ -238,6 +258,21 @@ body {
   box-shadow: 4px 4px 0 rgba(0, 0, 0, .35);
 }
 .share-btn:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 rgba(0, 0, 0, .35); }
+
+.qr-box { position: relative; text-align: center; }
+.qr-box img {
+  width: 128px;
+  background: #fff;
+  padding: 8px;
+  border: 3px solid #000;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, .35);
+}
+.qr-box span {
+  display: block;
+  font-size: .8rem;
+  font-weight: 700;
+  margin-top: 6px;
+}
 
 .reader-bottom {
   position: fixed;
