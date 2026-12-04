@@ -5,7 +5,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ASSETS = os.path.normpath(os.path.join(HERE, "..", "assets"))
 URL = "https://henkhaselager-stack.github.io/once-upon-a-time-in-tokyo/"
 
-qr = qrcode.QRCode(version=None, error_correction=qrcode.constants.ERROR_CORRECT_M, box_size=20, border=4)
+qr = qrcode.QRCode(version=None, error_correction=qrcode.constants.ERROR_CORRECT_H, box_size=20, border=8)
 qr.add_data(URL)
 qr.make(fit=True)
 img = qr.make_image(fill_color="black", back_color="white").convert("RGB")

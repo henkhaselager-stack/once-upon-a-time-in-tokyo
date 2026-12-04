@@ -88,7 +88,7 @@ const POEM = [
     "je eigen plek, no more mess"
   ],
   [
-    "Pak het maar uit."
+    "Je Sint."
   ]
 ];
 
@@ -125,7 +125,7 @@ POEM.forEach((lines, i) => {
   linesBox.className = 'lines';
   lines.forEach(line => {
     const p = document.createElement('p');
-    p.textContent = line;
+    p.textContent = line.charAt(0).toUpperCase() + line.slice(1);
     linesBox.appendChild(p);
   });
   panel.appendChild(num);
